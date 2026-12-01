@@ -1,0 +1,1 @@
+import{Gn as e,Hn as t,gr as n,pr as r}from"#entry";import{t as i}from"./BmP83cE4.js";var a={},o={class:`masonry-container sm:p-8`},s={class:`grid grid-cols-1 gap-4 lg:block list-none ps-0`};function c(i,a){return r(),e(`div`,o,[t(`ul`,s,[n(i.$slots,`default`)])])}var l=Object.assign(i(a,[[`render`,c]]),{__name:`ImageGallery`});export{l as default};
