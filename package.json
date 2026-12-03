@@ -13,12 +13,12 @@
     "typecheck": "nuxt typecheck"
   },
   "dependencies": {
-    "@iconify-json/lucide": "1.2.162",
+    "@iconify-json/lucide": "1.2.163",
     "@iconify-json/mdi": "1.2.3",
     "@iconify-json/ph": "1.2.2",
     "@iconify-json/twemoji": "1.2.5",
     "@iconify-json/simple-icons": "1.2.105",
-    "@iconify-json/vscode-icons": "1.2.102",
+    "@iconify-json/vscode-icons": "1.2.103",
     "@mermaid-js/layout-elk": "1.0.2",
     "@nuxt/content": "3.17.0",
     "@nuxt/fonts": "1.2.2",
@@ -28,7 +28,7 @@
     "better-sqlite3": "13.2.0",
     "drizzle-kit": "0.31.11",
     "drizzle-orm": "0.45.4",
-    "mermaid": "12.4.0",
+    "mermaid": "12.4.1",
     "tailwindcss": "4.3.5",
     "zod": "4.6.7"
   },
