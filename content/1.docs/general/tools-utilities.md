@@ -29,7 +29,7 @@ icon: 'i-ph-wrench'
 
 ### Prometheus
 
-- Exporters: See [Monitoring -> Prometheus -> Exporters page](../monitoring/prometheus/exporters/others).
+For a list of exporters, see [Monitoring -> Prometheus -> Exporters page](../monitoring/prometheus/exporters/others).
 
 ## Databases
 

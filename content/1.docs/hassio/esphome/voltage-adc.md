@@ -7,7 +7,7 @@ This is the config and board I use to detect the door bell buzzer "ringing" for 
 
 ![Door Bell Buzzer ESP32 Voltage detection](/docs/hassio/esphome/voltage-adc/esphome_adc_door_bell_overview.jpg)
 
-::callout{color="warn" icon="i-ph-warning"}
+::callout{color="warning" icon="i-ph-warning"}
 Before you do anything involving power, please make sure to use a Multimeter and/or contact an electrician before you hurt yourself.
 ::
 
