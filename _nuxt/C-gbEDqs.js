@@ -1,1 +1,0 @@
-import{Ar as e,Un as t,Wr as n,gn as r,pr as i}from"#entry";import{t as a}from"./i0XalJqz.js";import o from"./CU_zOJnQ.js";var s={__name:`ProseCaution`,setup(s){let c=r();return(r,s)=>(i(),t(o,{color:`error`,icon:n(c).ui.icons.caution},{default:e(()=>[a(r.$slots,`default`,{mdcUnwrap:`p`})]),_:3},8,[`icon`]))}};export{s as default};
