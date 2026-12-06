@@ -62,7 +62,6 @@ useSeoMeta({
         <UPageSection
             v-if="latestPost"
             title="Latest blog post"
-            :description="latestPost.description"
             :links="[{ to: '/blog', label: 'Click here for more blog posts', icon: 'i-lucide-arrow-right', trailing: true }]"
         >
             <UBlogPost
