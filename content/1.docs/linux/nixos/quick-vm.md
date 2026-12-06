@@ -56,7 +56,7 @@ ssh guest@localhost -p 22
 
 ## Files
 
-```json [flake.nix]
+```nix [flake.nix]
 {
   description = "Quick NixOS (24.05) VM";
 
@@ -74,7 +74,7 @@ ssh guest@localhost -p 22
 }
 ```
 
-```json [vm.nix]
+```nix [vm.nix]
 # Build this VM with nix build  ./#nixosConfigurations.vm.config.system.build.vm
 # Then run is with: ./result/bin/run-nixos-vm
 # To be able to connect with ssh enable port forwarding with:

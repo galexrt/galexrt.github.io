@@ -903,9 +903,7 @@ To guide you in creating a nginx image, I show you an example of a http webserve
 
 > **Golang Dockerfile Example**: (Example taken from [Shiju Varghese Medium Blog](https://medium.com/@shijuvar/deploying-go-web-apps-with-docker-1b7561b36f53#.lkj19wklp))
 >
-> ```dockerfile
-> ```
-
+```dockerfile
 # golang image where workspace (GOPATH) configured at /go.
 
 FROM golang\:latest
@@ -925,8 +923,7 @@ ENTRYPOINT ["/go/bin/golang-docker"]
 # http server listens on port 8080.
 
 EXPOSE 8080
-
-```text
+```
 
 > **WDWD**
 >

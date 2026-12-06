@@ -9,7 +9,7 @@ For more information about Raspberry Pi `config.txt` please visit [Raspberry Pi 
 
 ## Disable Wifi and BT
 
-```bash
+```ini
 dtoverlay=disable-wifi
 dtoverlay=disable-bt
 ```
@@ -20,7 +20,7 @@ dtoverlay=disable-bt
 
 To enable NVMe and the experimental PCIe Gen 3 support add the following to the bottom of your `/boot/config.txt` file.
 
-```bash
+```ini
 dtparam=nvme
 dtparam=pciex1_gen=3
 ```
@@ -29,7 +29,6 @@ dtparam=pciex1_gen=3
 
 Necessary if you use a PoE hat and want to boot of USB devices. You must make sure to have a power supply/PoE hat that delivers enough power `5V 5A`.
 
-```text
+```ini
 usb_max_current_enable=1
-
 ```

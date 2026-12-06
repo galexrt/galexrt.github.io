@@ -16,7 +16,7 @@ I'm talking about the [kubernetes/ingress-nginx controller](https://github.com/k
 
 With this NGINX server block snippet you can make sure that these endpoints (you can extend the list), can't be accessed from externally.
 
-```text [nginx-snippet.conf]
+```nginx [nginx-snippet.conf]
 location ~ ^/(healthz|metrics|readiness) {
     deny all;
     return 404;
