@@ -1,9 +1,26 @@
 import { readdirSync } from 'node:fs';
 import { join, relative } from 'node:path';
-
-const customElements = ['Center'];
+import { execFileSync } from 'node:child_process';
 
 const contentRoot = join(process.cwd(), 'content');
+const docsUpdateDates = new Map<string, string>();
+
+function getDocsUpdateDate(file: string): string | undefined {
+    const relativeFile = relative(process.cwd(), file);
+
+    if (!docsUpdateDates.has(relativeFile)) {
+        try {
+            docsUpdateDates.set(
+                relativeFile,
+                execFileSync('git', ['log', '-1', '--format=%aI', '--', relativeFile], { encoding: 'utf8' }).trim(),
+            );
+        } catch {
+            docsUpdateDates.set(relativeFile, '');
+        }
+    }
+
+    return docsUpdateDates.get(relativeFile) || undefined;
+}
 
 function markdownFiles(directory: string): string[] {
     return readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
@@ -57,6 +74,14 @@ export default defineNuxtConfig({
         '@vueuse/nuxt',
         'nuxt-site-config',
     ],
+
+    hooks: {
+        'content:file:afterParse': ({ file, content, collection }) => {
+            if (collection.name === 'docs' && file.path) {
+                content.updated = getDocsUpdateDate(file.path);
+            }
+        },
+    },
 
     app: {
         head: {
@@ -128,12 +153,6 @@ export default defineNuxtConfig({
                 'xml',
                 'yaml',
             ],
-        },
-    },
-
-    vue: {
-        compilerOptions: {
-            isCustomElement: (tag) => customElements.includes(tag),
         },
     },
 

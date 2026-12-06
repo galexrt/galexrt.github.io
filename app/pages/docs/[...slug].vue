@@ -25,8 +25,12 @@ useSeoMeta({
 </script>
 
 <template>
-    <UPage v-if="page">
-        <UPageHeader :title="page.title" :description="page.description" />
+    <UPage v-if="page" class="article-shell">
+        <UPageHeader
+            :title="page.title"
+            :description="page.description"
+            :ui="{ title: 'tracking-tight text-balance', description: 'max-w-2xl text-pretty' }"
+        />
 
         <UPageBody prose>
             <ContentRenderer v-if="page.body" :value="page" />

@@ -105,9 +105,9 @@ For Docker see the begining of script at [here](https://get.docker.com/) or run 
 
 ##### docker-compose Installation
 
-<center>
+::div{.text-center}
 ![docker-compose Logo](/blog/2016/docker-for-admins-workshop/docker-compose-logo.png)
-</center>
+::
 
 For `docker-compose` see the [docs](https://docs.docker.com/compose/install/) or run the following command:
 
@@ -305,10 +305,10 @@ Now you can start the database container and the WordPress container again.
 
 #### What have Layer Cakes to do with Docker Images?
 
-<center>
+::div{.text-center}
 ![Layer Cake from Wikimedia](/blog/2016/docker-for-admins-workshop/layer-cake-from-wikimedia.png)
 _Mhh, tasty, isn't it?_ But now back to the topic.
-</center>
+::
 
 <br>
 
@@ -319,9 +319,9 @@ Every "new" layer on top of it, is an action that had been run when building the
 
 Meaning if we create an image from the "baseimage" `fedora:23` like the example `Dockerfile`, a cross-section/profile would look like this:
 
-<center>
+::div{.text-center}
 ![Docker Dockerfile Layers](/blog/2016/docker-for-admins-workshop/docker-data-dockerfile-layers.png)
-</center>
+::
 
 That is one of the reasons, why Docker images are so small. If you download 10 images that are based on `debian:jessie`, you would only have to download the created/modified layers, because the baseimage is the same in this case.
 
@@ -970,10 +970,10 @@ spec:
 
 #### kubectl - Our tool to rule them all!
 
-<center>
+::div{.text-center}
 ![Kubernetes Zelda - It's dangerous to go alone](/blog/2016/docker-for-admins-workshop/kubernetes-its-dangerous-to-go-alone.png)
 _Zelda Meme intensifies_
-</center>
+::
 
 The `kubectl` command is used to create new "objects", view Pods, view Replication Controller and much more.
 

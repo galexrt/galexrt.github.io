@@ -18,7 +18,7 @@ useSeoMeta({
 
 <template>
     <UContainer>
-        <UPageHeader v-bind="page">
+        <UPageHeader v-bind="page" :ui="{ title: 'tracking-tight text-balance', description: 'max-w-2xl text-pretty' }">
             <template #links>
                 <BlogYearSelector />
             </template>
@@ -39,9 +39,7 @@ useSeoMeta({
                     :orientation="index === 0 ? 'horizontal' : 'vertical'"
                     :class="[index === 0 && 'col-span-full']"
                     variant="naked"
-                    :ui="{
-                        description: 'line-clamp-2',
-                    }"
+                    :ui="{ description: 'line-clamp-2 text-pretty' }"
                 />
             </UBlogPosts>
         </UPageBody>

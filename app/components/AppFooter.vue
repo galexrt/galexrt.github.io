@@ -1,34 +1,16 @@
 <script setup lang="ts">
 const links = [
     {
-        label: 'Resources',
-        children: [
-            {
-                label: 'Docs',
-                to: '/docs',
-            },
-            {
-                label: 'Blog',
-                to: '/blog',
-            },
-            {
-                label: 'About',
-                to: '/about',
-            },
-        ],
+        label: 'About',
+        to: '/about',
     },
     {
-        label: 'Legal',
-        children: [
-            {
-                label: 'Site Notice/ Imprint',
-                to: '/site-notice',
-            },
-            {
-                label: 'Privacy Policy',
-                to: '/privacy-policy',
-            },
-        ],
+        label: 'Site Notice/Imprint',
+        to: '/site-notice',
+    },
+    {
+        label: 'Privacy Policy',
+        to: '/privacy-policy',
     },
 ];
 </script>
@@ -36,13 +18,13 @@ const links = [
 <template>
     <USeparator class="h-px" />
     <UFooter :ui="{ top: 'border-b border-[var(--ui-border)]' }">
-        <UNavigationMenu :links="links" class="print:hidden" />
-
         <template #left>
             <p class="text-sm text-gray-500 dark:text-gray-400">
                 Copyright © {{ new Date().getFullYear() }} Alexander Trost. All rights reserved.
             </p>
         </template>
+
+        <UNavigationMenu :items="links" class="print:hidden" variant="pill" />
 
         <template #right>
             <UColorModeButton class="print:hidden" size="sm" />

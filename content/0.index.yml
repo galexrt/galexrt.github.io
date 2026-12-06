@@ -3,19 +3,25 @@ description: galexrt aka Alexander's homepage.
 hero:
   title: Galexrt
   description: Treasure Trove of My Knowledge
-  links: []
+  links:
+    - label: "Blog"
+      to: "/blog"
+      icon: "i-ph-article-medium"
+    - label: "Docs"
+      to: "/docs"
+      icon: "i-ph-files"
 features:
   title: "Links"
   description: ""
   items:
-    - title: "Docs"
-      description: "Tips, tricks, cheat sheets and docs treasure trove chest."
-      to: "/docs"
-      icon: "i-ph-files"
     - title: "Blog"
       description: "Posts on a blog, about technical, personal and random things."
       to: "/blog"
       icon: "i-ph-article-medium"
+    - title: "Docs"
+      description: "Tips, tricks, cheat sheets and docs treasure trove chest."
+      to: "/docs"
+      icon: "i-ph-files"
     - title: "Projects"
       description: "Projects that I have worked on."
       to: "/projects"

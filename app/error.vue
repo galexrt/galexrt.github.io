@@ -28,7 +28,9 @@ const { data: files } = useLazyAsyncData('search', () => queryCollectionSearchSe
     <UApp>
         <AppHeader />
 
-        <UError :error="error" />
+        <UMain id="main-content" tabindex="-1">
+            <UError :error="error" />
+        </UMain>
 
         <AppFooter />
 

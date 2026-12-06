@@ -73,7 +73,9 @@ I was pretty lucky to be there early, as I got my badge instantly. Others hadn't
 I was welcomed at the Rook both with swag from the Rook team for Rook. I also got the awesome green Rook birthday shirt, check it out on [Amazon](https://www.amazon.com/dp/B07781SN5J), part of the Rook team and I wear it in the photos below.
 ![Me with Rook swag](/blog/2017/kubecon-2017-austin/img_20171206_080008.jpg)
 
-<center>We also took photos of the team and community users who were there.</center>
+::div{.text-center}
+We also took photos of the team and community users who were there.
+::
 
 <table style="width:100%">
     <tbody>

@@ -9,7 +9,7 @@ const navigation = inject<Ref<ContentNavigationItem[]>>('navigation');
     <div>
         <AppHeader />
 
-        <UMain>
+        <UMain id="main-content" tabindex="-1">
             <UContainer class="max-w-[1800px]">
                 <UPage
                     :ui="{
@@ -31,7 +31,7 @@ const navigation = inject<Ref<ContentNavigationItem[]>>('navigation');
 
                     <UContentNavigation
                         class="mt-4 lg:hidden"
-                        :navigation="navigation[0].children"
+                        :navigation="navigation?.[0]?.children || []"
                         type="single"
                         orientation="vertical"
                     />

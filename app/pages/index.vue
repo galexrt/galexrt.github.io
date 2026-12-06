@@ -4,6 +4,27 @@ if (!page.value) {
     throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true });
 }
 
+const { data: latestPost } = await useAsyncData('latest-post', () => queryCollection('posts').order('date', 'DESC').first());
+const { data: recentDocs } = await useAsyncData('recent-docs', async () => {
+    const docs = await queryCollection('docs').all();
+
+    return docs
+        .filter((doc) => doc.updated)
+        .sort((a, b) => new Date(b.updated!).getTime() - new Date(a.updated!).getTime())
+        .slice(0, 3)
+        .map((doc) => ({
+            title: doc.title,
+            description: doc.description,
+            date: new Date(doc.updated!).toLocaleDateString('en', {
+                year: 'numeric',
+                month: 'short',
+                day: 'numeric',
+            }),
+            icon: 'i-lucide-file-text',
+            to: doc.path,
+        }));
+});
+
 useSeoMeta({
     titleTemplate: '',
     title: page.value.title,
@@ -19,7 +40,11 @@ useSeoMeta({
             :title="page.hero.title"
             :description="page.hero.description"
             :links="page.hero.links"
-            :ui="{ title: 'text-shadow-sm', description: 'text-shadow-sm text-gray-900 dark:text-white' }"
+            :ui="{
+                container: 'py-12 sm:py-16 lg:py-20',
+                title: 'text-shadow-sm',
+                description: 'text-shadow-sm text-gray-900 dark:text-white',
+            }"
         >
             <template #top>
                 <div
@@ -33,6 +58,49 @@ useSeoMeta({
                 <div class="absolute inset-0 bg-black/60 mix-blend-multiply" />
             </div>
         </UPageHero>
+
+        <UPageSection
+            v-if="latestPost"
+            title="Latest blog post"
+            :description="latestPost.description"
+            :links="[{ to: '/blog', label: 'Click here for more blog posts', icon: 'i-lucide-arrow-right', trailing: true }]"
+        >
+            <UBlogPost
+                :to="latestPost.path"
+                :title="latestPost.title"
+                :description="latestPost.description"
+                :image="latestPost.image"
+                :date="new Date(latestPost.date).toLocaleDateString('en', { year: 'numeric', month: 'short', day: 'numeric' })"
+                :authors="latestPost.authors"
+                :badge="latestPost.badge"
+                orientation="horizontal"
+                variant="naked"
+                :ui="{ description: 'line-clamp-2' }"
+            />
+        </UPageSection>
+
+        <UPageSection
+            v-if="recentDocs?.length"
+            title="Recently updated docs"
+            description="The latest documentation changes."
+            :links="[{ to: '/docs', label: 'Browse all docs', icon: 'i-lucide-arrow-right', trailing: true, size: 'xl' }]"
+        >
+            <UTimeline :items="recentDocs" orientation="vertical" :ui="{ root: 'flex-col gap-1.5' }">
+                <template #wrapper="{ item }">
+                    <UPageCard
+                        :to="item.to"
+                        :title="item.title"
+                        :description="item.description"
+                        spotlight
+                        :ui="{ description: 'line-clamp-2' }"
+                    >
+                        <template #footer>
+                            <span class="text-sm text-muted">Updated {{ item.date }}</span>
+                        </template>
+                    </UPageCard>
+                </template>
+            </UTimeline>
+        </UPageSection>
 
         <UPageSection
             v-for="(section, index) in page.sections"

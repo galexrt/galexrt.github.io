@@ -5,7 +5,9 @@ useHead({
     },
 });
 
-const { data: navigation } = await useAsyncData('navigation', () => queryCollectionNavigation('docs'));
+const { data: navigation } = await useAsyncData('navigation', () =>
+    queryCollectionNavigation('docs').then((res) => res[0].children ?? []),
+);
 
 const { data: files } = useLazyAsyncData('search', () => queryCollectionSearchSections('docs'), {
     server: false,
@@ -20,19 +22,14 @@ useSeoMeta({
 
 const links = [
     {
-        label: 'Docs',
-        to: '/docs',
-        icon: 'i-ph-book',
+        label: 'Blog',
+        to: '/blog',
+        icon: 'i-ph-article-medium',
     },
     {
         label: 'Docs',
         to: '/docs',
         icon: 'i-ph-files',
-    },
-    {
-        label: 'Blog',
-        to: '/blog',
-        icon: 'i-ph-article-medium',
     },
 ];
 
@@ -45,11 +42,9 @@ provide('navigation', navigation);
             color="linear-gradient(90deg, rgba(55,53,158,1) 0%, rgba(77,74,199,1) 35%, rgba(201,214,252,1) 100%)"
         />
 
-        <UMain>
-            <NuxtLayout>
-                <NuxtPage />
-            </NuxtLayout>
-        </UMain>
+        <NuxtLayout>
+            <NuxtPage />
+        </NuxtLayout>
 
         <ClientOnly>
             <LazyUContentSearch

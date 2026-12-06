@@ -39,7 +39,11 @@ if (post.value.image) {
         <UPageHero
             :title="post.title"
             :description="post.description"
-            :ui="{ title: 'text-shadow-sm', description: 'text-shadow-sm text-gray-900 dark:text-white' }"
+            :ui="{
+                container: 'py-12 sm:py-16 lg:py-20',
+                title: 'text-shadow-sm text-balance',
+                description: 'text-shadow-sm text-gray-900 dark:text-white text-pretty',
+            }"
         >
             <template #top>
                 <div
@@ -101,9 +105,9 @@ if (post.value.image) {
             </template>
         </UPageHero>
 
-        <UContainer>
+        <UContainer class="article-shell">
             <UPage>
-                <UPageBody>
+                <UPageBody prose>
                     <ContentRenderer v-if="post && post.body" :value="post" />
 
                     <USeparator v-if="surround?.length" />

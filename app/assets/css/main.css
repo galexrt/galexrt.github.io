@@ -5,6 +5,7 @@
 
 :root {
     --ui-radius: 0.25rem;
+    --reading-measure: 72ch;
 }
 
 @theme {
@@ -35,4 +36,66 @@
     background-image: url('/images/grey-prism.svg');
     background-repeat: repeat;
     background-attachment: fixed;
+}
+
+/* A visible, consistent focus treatment makes every interactive element easier to use. */
+:where(a, button, input, textarea, select, [tabindex]):focus-visible {
+    outline: 3px solid var(--ui-primary);
+    outline-offset: 3px;
+}
+
+:where(::selection) {
+    background: color-mix(in srgb, var(--ui-primary) 28%, transparent);
+    color: inherit;
+}
+
+.skip-link {
+    position: fixed;
+    z-index: 100;
+    top: 0.75rem;
+    left: 50%;
+    transform: translate(-50%, -180%);
+    border-radius: var(--ui-radius);
+    background: var(--ui-bg);
+    color: var(--ui-text-highlighted);
+    padding: 0.65rem 1rem;
+    font-weight: 700;
+    box-shadow: var(--ui-shadow-lg);
+    transition: transform 150ms ease-out;
+}
+
+.skip-link:focus {
+    transform: translate(-50%, 0);
+}
+
+.article-shell :where(.prose) {
+    max-width: var(--reading-measure);
+    font-size: 1.0625rem;
+    line-height: 1.8;
+}
+
+.article-shell :where(.prose) :where(h2, h3, h4) {
+    scroll-margin-top: 6rem;
+    text-wrap: balance;
+}
+
+.article-shell :where(.prose) :where(img, video) {
+    border: 1px solid var(--ui-border);
+    border-radius: calc(var(--ui-radius) * 2);
+}
+
+.article-shell :where(.prose) :where(pre) {
+    border: 1px solid var(--ui-border);
+    box-shadow: 0 12px 30px color-mix(in srgb, var(--ui-text) 10%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
 }
