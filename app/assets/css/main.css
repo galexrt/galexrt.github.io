@@ -3,6 +3,10 @@
 
 @source "../../../content";
 
+:root {
+    --ui-radius: 0.25rem;
+}
+
 @theme {
     --font-sans: 'DM Sans', sans-serif;
 
@@ -10,18 +14,6 @@
 }
 
 @theme static {
-    --color-azureradiance-50: #effaff;
-    --color-azureradiance-100: #dbf2fe;
-    --color-azureradiance-200: #bfe9fe;
-    --color-azureradiance-300: #93dcfd;
-    --color-azureradiance-400: #60c7fa;
-    --color-azureradiance-500: #3babf6;
-    --color-azureradiance-600: #258feb;
-    --color-azureradiance-700: #1e7ce1;
-    --color-azureradiance-800: #1e60af;
-    --color-azureradiance-900: #1e528a;
-    --color-azureradiance-950: #173254;
-
     --color-blueviolet-50: #f1f3fc;
     --color-blueviolet-100: #e5ebfa;
     --color-blueviolet-200: #cfd8f6;

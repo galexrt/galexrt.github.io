@@ -2,6 +2,8 @@ export default defineAppConfig({
     ui: {
         colors: {
             primary: 'blueviolet',
+            secondary: 'neutral',
+            neutral: 'neutral',
         },
 
         icons: {
@@ -50,7 +52,7 @@ export default defineAppConfig({
 
         button: {
             slots: {
-                base: 'rounded-full'
+                base: 'rounded-full',
             },
             defaultVariants: {
                 size: 'md',
@@ -71,8 +73,7 @@ export default defineAppConfig({
 
         footer: {
             slots: {
-
-                top:  'border-t border-gray-200 dark:border-gray-800 py-8 lg:py-16',
+                top: 'border-t border-gray-200 dark:border-gray-800 py-8 lg:py-16',
                 bottom: 'border-t border-gray-200 dark:border-gray-800',
             },
         },
@@ -80,7 +81,7 @@ export default defineAppConfig({
         pageHero: {
             slots: {
                 wrapper: 'lg:py-24',
-            }
+            },
         },
     },
 });

@@ -11,7 +11,14 @@ const navigation = inject<Ref<ContentNavigationItem[]>>('navigation');
 
         <UMain>
             <UContainer class="max-w-[1800px]">
-                <UPage :ui="{ root: 'lg:grid-cols-13', left: 'lg:col-span-4', center: 'lg:col-span-9', right: 'lg:col-span-3 order-first lg:order-last' }">
+                <UPage
+                    :ui="{
+                        root: 'lg:grid-cols-13',
+                        left: 'lg:col-span-4',
+                        center: 'lg:col-span-9',
+                        right: 'lg:col-span-3 order-first lg:order-last',
+                    }"
+                >
                     <template #left>
                         <UPageAside>
                             <template #top>
@@ -22,7 +29,12 @@ const navigation = inject<Ref<ContentNavigationItem[]>>('navigation');
                         </UPageAside>
                     </template>
 
-                    <UContentNavigation class="mt-4 lg:hidden" :navigation="navigation[0].children" type="single" orientation="vertical" />
+                    <UContentNavigation
+                        class="mt-4 lg:hidden"
+                        :navigation="navigation[0].children"
+                        type="single"
+                        orientation="vertical"
+                    />
 
                     <slot />
                 </UPage>

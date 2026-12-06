@@ -52,6 +52,7 @@ export default defineNuxtConfig({
         '@nuxt/image',
         '@nuxt/ui',
         '@nuxt/content',
+        '@nuxtjs/robots',
         '@nuxt/fonts',
         '@vueuse/nuxt',
         'nuxt-site-config',
@@ -66,6 +67,10 @@ export default defineNuxtConfig({
             ],
             meta: [{ name: 'darkreader-lock', content: '' }],
         },
+    },
+
+    robots: {
+        blockAiBots: 'training',
     },
 
     css: ['~/assets/css/main.css'],
@@ -92,8 +97,8 @@ export default defineNuxtConfig({
                 'info',
                 'warning',
                 'error',
+                'neutral',
                 // Custom colors
-                'azureradiance',
                 'blueviolet',
             ],
         }
@@ -115,7 +120,6 @@ export default defineNuxtConfig({
                 'html',
                 'ini',
                 'json',
-                'mermaid',
                 'proto',
                 'php',
                 'python',

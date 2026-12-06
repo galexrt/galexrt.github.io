@@ -1,7 +1,10 @@
 <script lang="ts" setup>
 const route = useRoute();
 
-const { data: posts } = await useAsyncData(() =>route.path+'', () => queryCollection('posts').order('date', 'DESC').all());
+const { data: posts } = await useAsyncData(
+    () => route.path + '',
+    () => queryCollection('posts').order('date', 'DESC').all(),
+);
 
 const cards = computed(() => {
     const result = new Map<number, number>();
@@ -18,11 +21,13 @@ const cards = computed(() => {
 
     console.log(result);
 
-    return [...result.entries().map((r) => ({
-        title: r[0].toString(),
-        description: `Total Posts: ${r[1]}`,
-        to: `/blog/${r[0]}`,
-    }))];
+    return [
+        ...result.entries().map((r) => ({
+            title: r[0].toString(),
+            description: `Total Posts: ${r[1]}`,
+            to: `/blog/${r[0]}`,
+        })),
+    ];
 });
 </script>
 

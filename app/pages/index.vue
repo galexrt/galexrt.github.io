@@ -50,7 +50,6 @@ useSeoMeta({
             </UPageGrid>
         </UPageSection>
 
-
         <UPageSection :ui="{ container: 'py-8 sm:py-12 lg:py-12' }">
             <UPageCTA v-bind="page.cta" class="bg-gray-100/50 dark:bg-gray-800/50 overflow-hidden @container" variant="naked" />
         </UPageSection>

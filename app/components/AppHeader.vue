@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { NavigationMenuItem } from '@nuxt/ui';
 
-const items = [
+const items: NavigationMenuItem[] = [
     {
         label: 'Home',
         to: '/',
@@ -27,7 +27,7 @@ const items = [
                 <img src="/favicon.png" class="size-10" />
 
                 <span class="text-xl font-semibold text-gray-900 dark:text-white">Galexrt</span>
-                <UBadge label="Sysadmin Garden of Eden" variant="subtle" class="hidden sm:block" />
+                <UBadge label="Treasure Trove of My Knowledge" variant="subtle" class="hidden sm:block" />
             </ULink>
         </template>
 

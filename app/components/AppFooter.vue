@@ -36,7 +36,7 @@ const links = [
 <template>
     <USeparator class="h-px" />
     <UFooter :ui="{ top: 'border-b border-[var(--ui-border)]' }">
-            <UNavigationMenu :links="links" class="print:hidden" />
+        <UNavigationMenu :links="links" class="print:hidden" />
 
         <template #left>
             <p class="text-sm text-gray-500 dark:text-gray-400">
