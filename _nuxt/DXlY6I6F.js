@@ -1,0 +1,1 @@
+import{Kn as e,Nr as t,gr as n,qr as r,yn as i}from"#entry";import{t as a}from"./BvUrw2a_.js";import o from"./DHW5iR8m.js";var s={__name:`ProseTip`,setup(s){let c=i();return(i,s)=>(n(),e(o,{color:`success`,icon:r(c).ui.icons.tip},{default:t(()=>[a(i.$slots,`default`,{mdcUnwrap:`p`})]),_:3},8,[`icon`]))}};export{s as default};

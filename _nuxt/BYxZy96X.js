@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{Gn as e,Kr as t,Mr as n,P as r,R as i,Un as a,hr as o,qr as s,vn as c,vr as l,wt as u}from"#entry";var d={base:`mt-8 pb-24 space-y-12`},f={__name:`UPageBody`,props:{as:{type:null,required:!1},class:{type:null,required:!1},ui:{type:Object,required:!1}},setup(f){let p=i(`pageBody`,f),m=c(),h=a(()=>r({extend:d,...m.ui?.pageBody||{}}));return(r,i)=>(o(),e(t(u),{as:t(p).as,class:s(h.value({class:[t(p).ui?.base,t(p).class]}))},{default:n(()=>[l(r.$slots,`default`)]),_:3},8,[`as`,`class`]))}};export{f as t};
