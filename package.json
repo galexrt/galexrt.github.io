@@ -44,7 +44,7 @@
     "nuxt": "4.7.1",
     "nuxt-site-config": "5.2.0",
     "nuxt-site-config-kit": "5.2.0",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "prettier-plugin-organize-imports": "4.3.0",
     "sharp": "0.35.6",
     "vue-tsc": "3.4.1"
