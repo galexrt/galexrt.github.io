@@ -29,7 +29,7 @@
     "better-sqlite3": "13.2.0",
     "drizzle-kit": "0.31.11",
     "drizzle-orm": "0.45.4",
-    "mermaid": "12.4.1",
+    "mermaid": "13.0.0",
     "tailwindcss": "4.3.5",
     "zod": "4.6.7"
   },
