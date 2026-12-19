@@ -1,0 +1,1 @@
+import{Jr as e,Pr as t,_r as n,bn as r,qn as i}from"#entry";import{t as a}from"./DEaWSLoS.js";import o from"./D1KTN2rI.js";var s={__name:`ProseNote`,setup(s){let c=r();return(r,s)=>(n(),i(o,{color:`info`,icon:e(c).ui.icons.info},{default:t(()=>[a(r.$slots,`default`,{mdcUnwrap:`p`})]),_:3},8,[`icon`]))}};export{s as default};

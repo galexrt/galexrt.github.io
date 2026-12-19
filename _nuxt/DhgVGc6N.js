@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$n as e,Pr as t,Yn as n,_r as r,br as i,i as a,r as o,t as s}from"#entry";import{t as c}from"./BmP83cE4.js";var l={};function u(c,l){return r(),n(`div`,null,[e(a),e(o,{id:`main-content`,tabindex:`-1`},{default:t(()=>[i(c.$slots,`default`)]),_:3}),e(s)])}var d=c(l,[[`render`,u]]);export{d as default};
