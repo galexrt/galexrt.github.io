@@ -201,8 +201,8 @@ importers:
         specifier: 1.2.5
         version: 1.2.5
       '@iconify-json/vscode-icons':
-        specifier: 1.2.108
-        version: 1.2.108
+        specifier: 1.2.109
+        version: 1.2.109
       '@mermaid-js/layout-elk':
         specifier: 1.0.2
         version: 1.0.2(mermaid@12.4.1)
@@ -1084,8 +1084,8 @@ packages:
   '@iconify-json/twemoji@1.2.5':
     resolution: {integrity: sha512-uKpuIEV0v6K5BW3Mjdyl+XKFVAbbcPxAgifKvEMtZoUZB5+YiY5zaMm2uNNCxyXzAWU9yNLlj41WU6/mvgALsw==}
 
-  '@iconify-json/vscode-icons@1.2.108':
-    resolution: {integrity: sha512-sAQcWq+a2LTFHKqvFaXKPJmMjR1ngcopqSe/0YgkmHBPvVt/7NRMpQOBvL3bRjt6Lz73xXf/N66KmmZVGaztGw==}
+  '@iconify-json/vscode-icons@1.2.109':
+    resolution: {integrity: sha512-RWcUh+iimSRtpC1/HURFNq2kVNpAGRlCSOVFnB6F5bJPcfPciA7p07KqBOAJJfSCuwGgwHl+ee2ZrXHSi+8aGA==}
 
   '@iconify/collections@1.0.765':
     resolution: {integrity: sha512-tNn4orTF0GFTjtXbWXeX5K6lW3Fc0zmrVlyxdDw5ZUJ7R5IVOoX4H0V2ES8TtewEaQXwWGvMnCG469mLMMsaaQ==}
@@ -7639,7 +7639,7 @@ snapshots:
     dependencies:
       '@iconify/types': 2.0.0
 
-  '@iconify-json/vscode-icons@1.2.108':
+  '@iconify-json/vscode-icons@1.2.109':
     dependencies:
       '@iconify/types': 2.0.0
 
