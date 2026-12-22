@@ -20,6 +20,6 @@ I created this presentation for a local IPv6 "Stammtisch" to talk about the curr
 
 If you want to present these slides somewhere, please get in contact with me first. Thanks!
 
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRbG0WGDIOhWw93j6vZfF7WP_4eowY7CraJZdqDe1xazk8hsY-m4bGe-BddszWLUlo7VwGJmYWFj-T4/embed?start=false&loop=true&delayms=5000" frameborder="0" height="575" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+[Download the presentation slides (PDF)](/blog/2019/sitrep-container-and-ipv6-presentation/slides.pdf).
 
 If you have any suggestions for the presentation, feel free to leave them in the comments.

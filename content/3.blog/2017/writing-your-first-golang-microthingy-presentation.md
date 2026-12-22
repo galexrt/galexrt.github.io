@@ -19,6 +19,6 @@ I created this presentation to talk a bit about Microservices and Goland. In add
 
 If you want to present my slides somewhere, please get in contact with me first. Thanks!
 
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSiW9gsn83Cw1MMbyvtyd8YLrZF31jZx5J8qIHq-9vsz-o_bwcjB8OUjAAwT6R-Zcdjbuch5Lx4_fc3/embed?start=false&loop=true&delayms=5000" frameborder="0" height="575" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+[Download the presentation slides (PDF)](/blog/2017/writing-your-first-golang-microthingy-presentation/slides.pdf).
 
 If you have any suggestions for the presentation, feel free to leave them in the comments. :)

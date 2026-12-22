@@ -20,6 +20,6 @@ I created this presentation to recap my visit to KubeCon 2017 in Austin for my c
 
 If you want to present my slides somewhere, please get in contact with me first. Thanks!
 
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQXDyp91vvRU36GmMBQmQlh0PTqQf-Utqck3tNggzU4BKoR5tN20dxQOs6hJzyDx7qjzpPoMzOlQuBX/embed?start=false&loop=true&delayms=5000" frameborder="0" height="575" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+[Download the presentation slides (PDF)](/blog/2018/kubecon-austin-2017-recap-presentation/slides.pdf).
 
 If you have any suggestions for the presentation, feel free to leave them in the comments. :)

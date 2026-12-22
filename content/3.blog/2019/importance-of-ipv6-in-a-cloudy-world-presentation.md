@@ -20,7 +20,7 @@ I created this presentation to show off why IPv6 is important in the current day
 
 If you want to present these slides somewhere, please get in contact with me first. Thanks!
 
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSTUOUprgklcX5m9_Xdl6gaGL1PxRvumW0IFrinej0e4cXyIqlGYs8tqusLBA1_ASJXRX5MGJ-v_KnP/embed?start=false&loop=true&delayms=5000" frameborder="0" height="575" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+[Download the presentation slides (PDF)](/blog/2019/importance-of-ipv6-in-a-cloudy-world-presentation/slides.pdf).
 
 If you have any suggestions for the presentation, feel free to leave them in the comments.
 

@@ -32,7 +32,7 @@ Checkout my blog post about the Container Days Hamburg 2018, see [Container Days
 
 If you want to present these slides somewhere, please get in contact with Kim-Norman Sahm or me first. Thanks!
 
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vR-pNSaQi-h6OTNKyUogshuChpDtnIVdPcO3TV8Y3i-4mRG19uJurJ04lmJUv6ys9p6dXeWNBpuNlp7/embed?start=false&loop=true&delayms=5000" frameborder="0" height="575" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+[Download the presentation slides (PDF)](/blog/2018/distributed-storage-with-rook-presentation/distributed-storage-with-rook.pdf).
 
 If you have any suggestions for the presentation, feel free to leave them in the comments. :)
 

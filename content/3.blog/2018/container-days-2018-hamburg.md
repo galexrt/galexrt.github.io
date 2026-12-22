@@ -254,7 +254,7 @@ I can reassure that it works, after the talk and questions I checked again and t
 
 The demo files can be found here: [GitHub galexrt/presentation-distributed-storage-with-rook](https://github.com/galexrt/presentation-distributed-storage-with-rook).
 
-The slides can be downloaded as a PDF here: [Distributed storage with Rook.pdf](/blog/2018/Container-Days-2018-Hamburg/Distributed storage with Rook.pdf).
+The slides can be downloaded as a PDF here: [distributed-storage-with-rook.pdf](/blog/2018/distributed-storage-with-rook-presentation/distributed-storage-with-rook.pdf).
 
 ### Lunch Time
 

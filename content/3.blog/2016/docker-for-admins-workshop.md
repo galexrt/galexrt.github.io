@@ -672,7 +672,7 @@ Like a glossar, but for Kubernetes.
 I highly recommend you to look through my Kubernetes presentation to get to know Kubernetes a bit before starting to work with it.
 Keep in mind, the presentation is written in german.
 
-<iframe src="https://docs.google.com/presentation/d/1XHl6MlB0GE2rmoXbe5_603UFVkFF2S3ud6Uc0QI7fPo/embed?start=false&loop=true&delayms=5000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+The original slides are no longer available. See the [Kubernetes v3 presentation](/blog/2017/kubernetes-v3-presentation) for the latest version published on this blog.
 
 ***
 
